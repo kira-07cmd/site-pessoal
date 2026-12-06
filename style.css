@@ -140,3 +140,96 @@ body {
   right: 10%;
   z-index: -1;
 }
+
+
+#Sobre-mim {
+  background: #121212 url("/img/nuvens-2x-fade.png") no-repeat bottom center / 100% auto;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 100px;
+  gap: 20px;
+}
+ #Sobre-mim h2 {
+  width: fit-content; /* faz o bloco ter o tamanho exato do texto */
+  margin: 0 auto 20px auto; /* centraliza horizontalmente e mantém 20px embaixo */
+  border-bottom: 1px solid var(--color);
+  padding-bottom: 6px; /* dá um espaço entre o texto e a linha */
+  font-size: 38px;
+  
+ }
+
+ #nuvem-sobre-mim {
+  position: absolute;
+  z-index: -1;
+  height: 100%;
+  width: 100%;
+ }
+
+ .containers-stacks {
+  margin-top: 70px;
+  display: flex;
+  gap: 80px;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 200px;
+
+
+ }
+ .container-stack1 { 
+  width: 335px;
+  height:357px;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid var(--color);
+  border-radius: 19px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);         
+  -webkit-backdrop-filter:blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.4);
+ }
+
+ .container-stack1 li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px;
+  font-size: 12px;
+  list-style: none;
+  font-size: 20px;
+ }
+
+
+ .container-stack2 { 
+  justify-content: center;
+  align-items: center;
+  width: 335px;
+  height: 357px;
+  border: 1px solid var(--color);
+  border-radius: 19px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);         
+  -webkit-backdrop-filter:blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.4);
+ }
+
+  .container-stack2 li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    font-size: 20px;
+    list-style: none;
+  }
+
+  #icones-tecnologias {
+    height: 20px;
+    width: 20px;
+  }
