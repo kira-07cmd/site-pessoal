@@ -157,9 +157,8 @@ body {
   margin: 0 auto 20px auto; /* centraliza horizontalmente e mantém 20px embaixo */
   border-bottom: 1px solid var(--color);
   padding-bottom: 6px; /* dá um espaço entre o texto e a linha */
-  font-size: 38px;
-  
- }
+  font-size: 48px;
+   }
 
  #nuvem-sobre-mim {
   position: absolute;
@@ -176,60 +175,68 @@ body {
   align-items: center;
   width: 100%;
   height: 200px;
-
-
- }
- .container-stack1 { 
-  width: 335px;
-  height:357px;
-  justify-content: center;
-  align-items: center;
-  border: 1px solid var(--color);
-  border-radius: 19px;
-  background: rgba(255, 255, 255, 0.15);
-  backdrop-filter: blur(12px);         
-  -webkit-backdrop-filter:blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.25);
-  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.4);
- }
-
- .container-stack1 li {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  padding: 10px;
-  font-size: 12px;
-  list-style: none;
-  font-size: 20px;
- }
-
-
+}
+ .container-stack1,
  .container-stack2 { 
-  justify-content: center;
-  align-items: center;
-  width: 335px;
-  height: 357px;
-  border: 1px solid var(--color);
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Centraliza o bloco de itens verticalmente dentro do card */
+  gap: 20px;               /* Deixa o espaçamento vertical igual entre todos os itens */
+  height: 325px;
+  width: 350px;
+  list-style: none;
+  padding: 24px;  
   border-radius: 19px;
   background: rgba(255, 255, 255, 0.15);
   backdrop-filter: blur(12px);         
   -webkit-backdrop-filter:blur(12px);
   border: 1px solid rgba(255, 255, 255, 0.25);
   box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.4);
+ 
  }
-
+  .container-stack1 li,
   .container-stack2 li {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    padding: 10px;
-    font-size: 20px;
-    list-style: none;
+   font-size: 20px;
+   display: flex;
+   align-items: center;            /* Alinha o texto e o ícone na mesma altura */
+   justify-content: space-around;      /* Mantém o ícone e o texto alinhados à esquerda */
+   gap:-80px; 
+   width: 100%;          
   }
 
   #icones-tecnologias {
-    height: 20px;
-    width: 20px;
+    height: 25px;
+    width: 25px;
+    object-fit: contain
+  }
+
+  .imagem-projetos {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+  }
+
+
+  .projeto-container1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centraliza o bloco de itens verticalmente dentro do card */
+    gap: 20px;               /* Deixa o espaçamento vertical igual entre todos os itens */
+    height: 325px;
+    width: 350px;
+    list-style: none;
+    padding: 24px;  
+    border-radius: 19px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);         
+    -webkit-backdrop-filter:blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.4);
+    
+  }
+  .projeto-container1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
   }
