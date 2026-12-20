@@ -1,0 +1,239 @@
+/* =========================================
+   CORES (60/30/10)
+   ========================================= */
+   :root {
+    --fundo: #F7F7F5;     /* 60% — branco-gelo */
+    --texto: #161616;     /* 30% — grafite */
+    --cinza: #6B6B66;     /* 10% — textos de apoio */
+    --linha: #E2E2DE;     /* linhas divisórias */
+    --destaque: #CC336B;  /* toque de peônia */
+  }
+  
+  /* =========================================
+     BASE
+     ========================================= */
+  * {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    background:var(--fundo);
+    color: var(--texto);
+    font-family: 'Inter', system-ui, sans-serif;
+    letter-spacing: -0.01em;          /* letras levemente mais juntas */
+    -webkit-font-smoothing: antialiased;
+  }
+  
+  a {
+    color: var(--texto);
+  }
+  
+  a:hover {
+    color:#386b0f;
+  }
+  
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* =========================================
+     COLUNA CENTRAL (os espaçamentos principais)
+     ========================================= */
+  .container {
+    max-width: 720px;                 /* largura máxima da coluna */
+    margin: 0 auto;                   /* centraliza na tela */
+    padding: 40px 32px 64px;          /* topo 40 · laterais 32 · fim 64 */
+    display: flex;
+    flex-direction: column;
+    gap: 120px;                       /* espaço entre as seções */
+  }
+  
+  .secao {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;                        /* rótulo → conteúdo */
+  }
+  
+  /* Rótulo pequeno em fonte mono */
+  .rotulo {
+    margin: 0;
+    font-family: 'IBM Plex Mono', ui-monospace, monospace;
+    font-size: 13px;
+    color: var(--cinza);
+  }
+  
+  .cinza {
+    color: var(--cinza);
+  }
+  
+  /* =========================================
+     CABEÇALHO
+     ========================================= */
+  .header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 15px;
+  }
+  
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+    text-decoration: none;
+  }
+  
+ 
+  
+  .menu {
+    display: flex;
+    gap: 4px;
+  }
+  
+  .menu a {
+    padding: 10px 12px;               /* área de clique maior */
+    color: var(--cinza);
+    text-decoration: none;
+  }
+  
+  .menu a:hover {
+    color:#3b8003;
+  }
+  
+  /* =========================================
+     INÍCIO
+     ========================================= */
+  .inicio {
+    gap: 28px;
+  }
+  
+  .foto {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    object-fit: cover;             /* preto e branco */
+  }
+  
+  h1 {
+    margin: 0;
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+  }
+  
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;                    /* vertical 8 · horizontal 24 */
+    font-size: 15px;
+  }
+  
+  .links a {
+    padding: 8px 0;
+    text-underline-offset: 4px;
+  }
+  
+  /* =========================================
+     PROJETOS
+     ========================================= */
+  .lista-projetos li {
+    border-top: 1px solid var(--linha);
+  }
+  
+  .lista-projetos li:last-child {
+    border-bottom: 1px solid var(--linha);
+  }
+  
+  .projeto {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 24px;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 22px 0;
+    text-decoration: none;
+  }
+  
+  .projeto-nome {
+    font-size: 17px;
+    font-weight: 500;
+  }
+  
+  .projeto-desc {
+    flex: 1 1 240px;                  /* ocupa o espaço do meio */
+    font-size: 15px;
+    color: var(--cinza);
+  }
+  
+  /* =========================================
+     STACKS
+     ========================================= */
+  .stacks {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    font-size: 17px;
+    line-height: 1.9;
+  }
+  
+  .stacks .rotulo {
+    margin-bottom: 8px;
+  }
+  
+  /* =========================================
+     SOBRE E CONTATO
+     ========================================= */
+  .texto {
+    margin: 0;
+    font-size: 17px;
+    line-height: 1.7;
+  }
+  
+  .destaque {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+  }
+  
+  .email {
+    align-self: flex-start;
+    padding: 4px 0;
+    text-underline-offset: 6px;
+    text-decoration-color:#3b8003;
+  }
+  
+  /* =========================================
+     RODAPÉ
+     ========================================= */
+  .rodape {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: space-between;
+  }
+  
+  /* =========================================
+     CELULAR
+     ========================================= */
+  @media (max-width: 600px) {
+    .container {
+      padding: 32px 20px 48px;
+      gap: 88px;
+    }
+  
+    h1 {
+      font-size: 30px;
+    }
+  
+    .destaque {
+      font-size: 22px;
+    }
+  }
