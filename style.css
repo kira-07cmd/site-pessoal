@@ -217,6 +217,35 @@
     gap: 12px;
     justify-content: space-between;
   }
+
+    /* =========================================
+     Botão de Copiar email
+     ========================================= */
+
+ .email-linha {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.copiar {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 13px;
+  color: var(--cinza);
+  background: none;
+  border: 1px solid var(--linha);
+  border-radius: 999px;
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+.copiar:hover {
+  color: var(--destaque);
+  border-color: var(--destaque);
+}
+
+
   
   /* =========================================
      CELULAR
@@ -239,3 +268,6 @@
       font-size: 22px;
     }
   }
+
+
+
